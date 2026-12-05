@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - MaazPay</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>▰ MaazPay</h2>
+
+        <ul>
+
+            <li><a class="selected" href="dashboard.html">🏠 Dashboard</a></li>
+
+            <li><a href="#transactions">📋 Transactions</a></li>
+
+            <li><a href="cards.html">💳 Cards</a></li>
+
+            <li><a href="services.html">💸 Services</a></li>
+
+            <li><a href="contact.html">📞 Support</a></li>
+
+            <li><a href="index.html">🚪 Logout</a></li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Dashboard -->
+
+    <main class="dashboard-main">
+
+        <div class="dashboard-header">
+
+            <div>
+                <h1>Welcome Back, Maaz! 👋</h1>
+                <p>Here's your account overview.</p>
+            </div>
+
+            <div class="profile">
+                👤 Maaz Khan
+            </div>
+
+        </div>
+
+
+        <!-- Balance Cards -->
+
+        <section class="balance-container">
+
+            <div class="balance-box blue">
+
+                <p>Total Balance</p>
+
+                <h2>$12,450.75</h2>
+
+                <small>↑ 12% This Month</small>
+
+            </div>
+
+
+            <div class="balance-box green">
+
+                <p>Monthly Income</p>
+
+                <h2>$8,250.00</h2>
+
+                <small>↑ 8% This Month</small>
+
+            </div>
+
+
+            <div class="balance-box pink">
+
+                <p>Monthly Expenses</p>
+
+                <h2>$4,200.75</h2>
+
+                <small>↑ 5% This Month</small>
+
+            </div>
+
+        </section>
+
+
+        <!-- Dashboard Content -->
+
+        <section class="dashboard-content">
+
+
+            <div class="dashboard-card">
+
+                <h2>Your Cards</h2>
+
+                <div class="dashboard-bank-card">
+
+                    <h3>▰ MaazPay <span>VISA</span></h3>
+
+                    <p>•••• •••• •••• 3456</p>
+
+                    <h4>MAAZ KHAN</h4>
+
+                </div>
+
+                <br>
+
+                <a href="cards.html" class="primary-btn">
+                    View Cards
+                </a>
+
+            </div>
+
+
+            <div class="dashboard-card" id="transactions">
+
+                <h2>Recent Transactions</h2>
+
+
+                <div class="transaction">
+
+                    <div>
+                        <h4>Money Received</h4>
+                        <small>From Ahmed Raza</small>
+                    </div>
+
+                    <strong class="income">+$500.00</strong>
+
+                </div>
+
+
+                <div class="transaction">
+
+                    <div>
+                        <h4>Online Shopping</h4>
+                        <small>Sample Store</small>
+                    </div>
+
+                    <strong class="expense">-$120.00</strong>
+
+                </div>
+
+
+                <div class="transaction">
+
+                    <div>
+                        <h4>Electricity Bill</h4>
+                        <small>Utility Payment</small>
+                    </div>
+
+                    <strong class="expense">-$75.00</strong>
+
+                </div>
+
+
+                <div class="transaction">
+
+                    <div>
+                        <h4>Money Received</h4>
+                        <small>From Ali Khan</small>
+                    </div>
+
+                    <strong class="income">+$1,000.00</strong>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <div class="demo-notice">
+            Dashboard balances and transactions are fictional sample data.
+            No real banking operations are available.
+        </div>
+
+    </main>
+
+</div>
+
+
+</body>
+</html>

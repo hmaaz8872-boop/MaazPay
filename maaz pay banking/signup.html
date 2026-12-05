@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Signup - MaazPay</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+<a href="index.html" class="logo">▰ MaazPay</a>
+
+
+<section class="auth-container">
+
+    <div class="auth-left">
+
+        <h1>Join MaazPay Today!</h1>
+
+        <div class="auth-icon">📱</div>
+
+        <p>
+            Explore a modern and simple digital banking website.
+        </p>
+
+    </div>
+
+
+    <div class="auth-right">
+
+        <h2>Create Your Account</h2>
+
+        <p>Fill in your details below.</p>
+
+
+        <form onsubmit="signupUser(event)">
+
+            <label>Full Name</label>
+
+            <input type="text"
+            placeholder="Enter your full name" required>
+
+
+            <label>Email Address</label>
+
+            <input type="email"
+            placeholder="Enter your email" required>
+
+
+            <label>Password</label>
+
+            <input type="password"
+            placeholder="Create password"
+            minlength="6" required>
+
+
+            <label>Confirm Password</label>
+
+            <input type="password"
+            placeholder="Confirm password"
+            minlength="6" required>
+
+
+            <button type="submit" class="auth-button">
+                Create Account
+            </button>
+
+        </form>
+
+        <p id="signupMessage"></p>
+
+        <p class="auth-footer">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+        <p class="demo-warning">
+            Demo form only. Do not enter real personal information.
+        </p>
+
+    </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

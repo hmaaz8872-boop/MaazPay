@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - MaazPay</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <h2 class="logo">▰ MaazPay</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="cards.html">Cards</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    </nav>
+</header>
+
+
+<section class="page-banner">
+
+    <h1>Contact Us</h1>
+
+    <p>Have questions? Get in touch with us.</p>
+
+</section>
+
+
+<section class="contact-section">
+
+    <div class="contact-info">
+
+        <h2>Let's Talk!</h2>
+
+        <p>
+            Have any questions about MaazPay?
+            Send us a message using the contact form.
+        </p>
+
+        <div class="contact-item">
+            <h3>📧 Email</h3>
+            <p>hello@maazpay.example</p>
+        </div>
+
+        <div class="contact-item">
+            <h3>📞 Phone</h3>
+            <p>+92 300 0000000</p>
+        </div>
+
+        <div class="contact-item">
+            <h3>📍 Location</h3>
+            <p>Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+
+    <div class="contact-form">
+
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="contactMessage(event)">
+
+            <label>Your Name</label>
+
+            <input type="text" placeholder="Enter your name" required>
+
+
+            <label>Email Address</label>
+
+            <input type="email" placeholder="Enter your email" required>
+
+
+            <label>Subject</label>
+
+            <input type="text" placeholder="Enter subject" required>
+
+
+            <label>Your Message</label>
+
+            <textarea rows="5" placeholder="Write your message..." required></textarea>
+
+
+            <button type="submit" class="primary-btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="contactMessage"></p>
+
+        <small>Demo form only. Messages are not sent to a real company.</small>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <h2>▰ MaazPay</h2>
+
+    <p>Your Digital Banking Experience.</p>
+
+    <p>All Rights Reserved © 2026 MaazPay</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
